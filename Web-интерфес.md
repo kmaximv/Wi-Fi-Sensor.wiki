@@ -1,4 +1,4 @@
-[![Status](/kmaximv/Wi-Fi-Sensor/blob/master/screenshots/Status.png)](/kmaximv/Wi-Fi-Sensor/blob/master/screenshots/Status.png)
+[![Status](/kmaximv/Wi-Fi-Sensor/blob/master/screenshots/web/status.png)](/kmaximv/Wi-Fi-Sensor/blob/master/screenshots/web/status.png)
 
 [![Control](/kmaximv/Wi-Fi-Sensor/blob/master/screenshots/Control.png)](/kmaximv/Wi-Fi-Sensor/blob/master/screenshots/Control.png)
 
