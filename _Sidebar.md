@@ -14,4 +14,4 @@
 - [Web-интерфес](Web-интерфес) 
 - [OpenHab](OpenHab)
 
-## FAQ
+[FAQ](FAQ)
