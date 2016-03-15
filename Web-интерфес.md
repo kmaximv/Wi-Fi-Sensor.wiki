@@ -1,6 +1,6 @@
 [![Status](/kmaximv/Wi-Fi-Sensor/blob/master/screenshots/web/status.png)](/kmaximv/Wi-Fi-Sensor/blob/master/screenshots/web/status.png)
 
-[![Control](/kmaximv/Wi-Fi-Sensor/blob/master/screenshots/Control.png)](/kmaximv/Wi-Fi-Sensor/blob/master/screenshots/Control.png)
+[![Control](/kmaximv/Wi-Fi-Sensor/blob/master/screenshots/web/control.png)](/kmaximv/Wi-Fi-Sensor/blob/master/screenshots/web/control.png)
 
 [![ConfigESP](/kmaximv/Wi-Fi-Sensor/blob/master/screenshots/ConfigESP.png)](/kmaximv/Wi-Fi-Sensor/blob/master/screenshots/ConfigESP.png)
 
