@@ -5,6 +5,8 @@
    - Скачиваем файлы по [ссылке](https://github.com/kmaximv/Wi-Fi-Sensor/tree/master/esp_sensor)
    - Открываем файл с расширением *.ino в программе IDE Arduino
    - Выбираем наш модуль в настройках 
+
   [![arduino-ide](/kmaximv/Wi-Fi-Sensor/blob/master/screenshots/thumbs/arduino-ide.png)](/kmaximv/Wi-Fi-Sensor/blob/master/screenshots/arduino-ide.png)
+
    - Переводим модуль в режим прошивки 
    - Прошиваем, нажав кнопку "Загрузка"
