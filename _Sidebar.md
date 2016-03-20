@@ -13,5 +13,5 @@
 - [Печатная плата](Печатная-плата) 
 - [Web-интерфес](Web-интерфес) 
 - [OpenHab](OpenHab)
-
+- [Raspberry Pi 2](Raspberry-Pi-2)
 [FAQ](FAQ)
