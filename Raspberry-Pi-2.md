@@ -77,19 +77,20 @@ Addons copy in /usr/share/openhab/addons
 
 # Mosquitto
 
-sudo wget http://repo.mosquitto.org/debian/mosquitto-repo.gpg.key
-sudo apt-key add mosquitto-repo.gpg.key
+    sudo wget http://repo.mosquitto.org/debian/mosquitto-repo.gpg.key
+    sudo apt-key add mosquitto-repo.gpg.key
  
-cd /etc/apt/sources.list.d/
+    cd /etc/apt/sources.list.d/
 
-sudo wget http://repo.mosquitto.org/debian/mosquitto-jessie.list
+    sudo wget http://repo.mosquitto.org/debian/mosquitto-jessie.list
 
-sudo apt-get update
-sudo apt-get install mosquitto
+    sudo apt-get update
+    sudo apt-get install mosquitto
 
-netstat -anplt | grep 1883
+    netstat -anplt | grep 1883
 
-sudo mosquitto_sub -h test.mosquitto.org -t "#" -v
+    sudo mosquitto_sub -h test.mosquitto.org -t "#" -v
 
 ### Просмотр лога
-sudo tail -f -n 100 /var/log/openhab/openhab.log
+
+    sudo tail -f -n 100 /var/log/openhab/openhab.log
