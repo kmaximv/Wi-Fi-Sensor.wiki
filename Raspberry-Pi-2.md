@@ -104,8 +104,8 @@
 
     netstat -anplt | grep 1883
 
-    sudo mosquitto_sub -h test.mosquitto.org -t "#" -v
-
-### Просмотр лога
+### Просмотр логов OpenHab
 
     sudo tail -f -n 100 /var/log/openhab/openhab.log
+    sudo tail -f -n 100 /var/log/openhab/events.log
+
