@@ -32,10 +32,12 @@
 
 # Java 8
     
-    Проверяем версию:
+Проверяем версию:
+
     java -version
 
-    Если нет, устанавливаем:
+Если нет, устанавливаем:
+
     sudo apt-get install oracle-java8-jdk
 
 
@@ -74,12 +76,15 @@
 ### HABmin
 
 Скачиваем:
+
     https://github.com/cdjackson/HABmin/archive/master.zip
 
 Распаковываем по пути:
+
     /usr/share/openhab/webapps/habmin
 
 Аддоны копируем по пути:
+
     /usr/share/openhab/addons
 
 
@@ -96,6 +101,7 @@
     sudo apt-get install mosquitto
 
 Проверяем слушает ли mosquitto на порту 1883:
+
     netstat -anplt | grep 1883
 
     sudo mosquitto_sub -h test.mosquitto.org -t "#" -v
