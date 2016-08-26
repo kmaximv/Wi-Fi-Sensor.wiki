@@ -31,8 +31,11 @@
 
 
 # Java 8
-
+    
+    Проверяем версию:
     java -version
+
+    Если нет, устанавливаем:
     sudo apt-get install oracle-java8-jdk
 
 
@@ -57,6 +60,8 @@
     sudo usermod -G root pi
     sudo chmod -R 775 /usr/share/openhab/
 
+    После перезапуска права сбрасываются.
+
 ### Addons
 
     sudo apt-get install openhab-addon-binding-mpd
@@ -68,11 +73,14 @@
 
 ### HABmin
 
-https://github.com/cdjackson/HABmin/archive/master.zip
+Скачиваем:
+    https://github.com/cdjackson/HABmin/archive/master.zip
 
-/usr/share/openhab/webapps/habmin
+Распаковываем по пути:
+    /usr/share/openhab/webapps/habmin
 
-Addons copy in /usr/share/openhab/addons
+Аддоны копируем по пути:
+    /usr/share/openhab/addons
 
 
 # Mosquitto
@@ -87,6 +95,7 @@ Addons copy in /usr/share/openhab/addons
     sudo apt-get update
     sudo apt-get install mosquitto
 
+Проверяем слушает ли mosquitto на порту 1883:
     netstat -anplt | grep 1883
 
     sudo mosquitto_sub -h test.mosquitto.org -t "#" -v
