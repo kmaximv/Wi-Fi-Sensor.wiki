@@ -1,20 +1,32 @@
 Добавляем доступ на UART
+```bash
 sudo chmod 666 /dev/ttyACM0
+```
 
 Прописываем адрес устройства
+```bash
 echo -e "\xB4\x00\x00\x00\x00\x00\xB4" > /dev/ttyACM0
+```
 
 Посылаем запрос на значение напряжения
+```bash
 echo -e "\xB0\x00\x00\x00\x00\x00\xB0" > /dev/ttyACM0
+```
 
 Ток
+```bash
 echo -e "\xB1\x00\x00\x00\x00\x00\xB1" > /dev/ttyACM0
+```
 
 Активная мощность
+```bash
 echo -e "\xB2\x00\x00\x00\x00\x00\xB2" > /dev/ttyACM0
+```
 
 Wh
+```bash
 echo -e "\xB3\x00\x00\x00\x00\x00\xB3" > /dev/ttyACM0
+```
 Для сброса показаний необходимо нажать и удерживать 5 секунд кнопку на плате.
 
 
