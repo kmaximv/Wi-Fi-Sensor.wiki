@@ -87,3 +87,7 @@ Java HotSpot(TM) Client VM (build 25.101-b13, mixed mode)
 Проверяем слушает ли mosquitto на порту 1883:
 
     netstat -anplt | grep 1883
+
+### Смотрим температуру процессора
+
+    cat /sys/devices/virtual/thermal/thermal_zone0/temp
