@@ -11,6 +11,12 @@
 # sudo dd if=Armbian_5.20_Orangepipc_Debian_jessie_3.4.112.img of=/dev/sdd bs=1M
 ```
 
+### Стандартный пароль
+
+    Login: root
+    Pass: 1234
+
+
 Static IP
 ```bash
 # nano /etc/network/interfaces
@@ -42,8 +48,42 @@ Java(TM) SE Runtime Environment (build 1.8.0_101-b13)
 Java HotSpot(TM) Client VM (build 25.101-b13, mixed mode)
 ```
 
+# OpenHab
+
+    wget -qO - 'https://bintray.com/user/downloadSubjectPublicKey?username=openhab' | apt-key add -
+    echo "deb http://dl.bintray.com/openhab/apt-repo stable main" | tee /etc/apt/sources.list.d/openhab.list
+    apt-get update
+    apt-get install openhab-runtime
+
+
+### Автозагрузка 
+
 ```bash
 /bin/systemctl daemon-reload
 /bin/systemctl enable openhab.service
 /bin/systemctl start openhab.service
 ```
+
+### Addons
+
+    apt-get install openhab-addon-binding-mpd
+    apt-get install openhab-addon-binding-mqtt
+    apt-get install openhab-addon-binding-zwave
+    apt-get install openhab-addon-io-myopenhab
+    apt-get install openhab-addon-persistence-rrd4j
+
+# Mosquitto
+
+    wget http://repo.mosquitto.org/debian/mosquitto-repo.gpg.key
+    apt-key add mosquitto-repo.gpg.key
+ 
+    cd /etc/apt/sources.list.d/
+
+    wget http://repo.mosquitto.org/debian/mosquitto-jessie.list
+
+    apt-get update
+    apt-get install mosquitto
+
+Проверяем слушает ли mosquitto на порту 1883:
+
+    netstat -anplt | grep 1883
