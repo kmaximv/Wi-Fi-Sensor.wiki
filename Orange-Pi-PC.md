@@ -3,6 +3,7 @@ http://piboard.io/topic/6/%D0%BE%D0%BF%D0%B5%D1%80%D0%B0%D1%86%D0%B8%D0%BE%D0%BD
 http://www.armbian.com/orange-pi-pc/
 
 http://image.armbian.com/Armbian_5.20_Orangepipc_Debian_jessie_3.4.112.7z
+
 sudo dd if=Armbian_5.20_Orangepipc_Debian_jessie_3.4.112.img of=/dev/sdd bs=1M
 
 nano /etc/network/interfaces
@@ -14,3 +15,13 @@ iface eth0 inet static
     netmask 255.255.255.0
     gateway 192.168.2.1
 
+
+Java 8
+
+```bash
+echo "deb http://ppa.launchpad.net/webupd8team/java/ubuntu xenial main" | tee /etc/apt/sources.list.d/webupd8team-java.list
+echo "deb-src http://ppa.launchpad.net/webupd8team/java/ubuntu xenial main" | tee -a /etc/apt/sources.list.d/webupd8team-java.list
+apt-key adv --keyserver hkp://keyserver.ubuntu.com:80 --recv-keys EEA14886
+apt-get update
+apt-get install oracle-java8-installer
+```
