@@ -14,5 +14,7 @@
 - [Web-интерфес](Web-интерфес) 
 - [OpenHab](OpenHab)
 - [Raspberry Pi 2](Raspberry-Pi-2)
+- [Orange Pi PC](Orange-Pi-PC)
+
 
 [FAQ](FAQ)
