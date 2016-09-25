@@ -8,12 +8,12 @@
 
 Записываем на SD
 ```bash
-sudo dd if=Armbian_5.20_Orangepipc_Debian_jessie_3.4.112.img of=/dev/sdd bs=1M
+# sudo dd if=Armbian_5.20_Orangepipc_Debian_jessie_3.4.112.img of=/dev/sdd bs=1M
 ```
 
 Static IP
 ```bash
-nano /etc/network/interfaces
+# nano /etc/network/interfaces
 
 allow-hotplug eth0
 
@@ -31,4 +31,13 @@ echo "deb-src http://ppa.launchpad.net/webupd8team/java/ubuntu xenial main" | te
 apt-key adv --keyserver hkp://keyserver.ubuntu.com:80 --recv-keys EEA14886
 apt-get update
 apt-get install oracle-java8-installer
+```
+
+Проверяем версию
+```bash
+# java -version
+
+java version "1.8.0_101"
+Java(TM) SE Runtime Environment (build 1.8.0_101-b13)
+Java HotSpot(TM) Client VM (build 25.101-b13, mixed mode)
 ```
