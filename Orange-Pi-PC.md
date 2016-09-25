@@ -41,3 +41,9 @@ java version "1.8.0_101"
 Java(TM) SE Runtime Environment (build 1.8.0_101-b13)
 Java HotSpot(TM) Client VM (build 25.101-b13, mixed mode)
 ```
+
+```bash
+/bin/systemctl daemon-reload
+/bin/systemctl enable openhab.service
+/bin/systemctl start openhab.service
+```
