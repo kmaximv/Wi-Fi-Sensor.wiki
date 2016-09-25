@@ -29,6 +29,16 @@ iface eth0 inet static
     gateway 192.168.2.1
 ```
 
+Часовой пояс
+
+    dpkg-reconfigure tzdata
+
+Меняем частоту процессора min_speed и max_speed
+
+    nano /etc/default/cpufrequtils
+    service cpufrequtils restart
+
+
 ### Java 8
 
 ```bash
