@@ -2,6 +2,7 @@
 - [EspSoftwareSerial](https://github.com/plerup/espsoftwareserial)
 - [PZEM004T](https://github.com/olehs/PZEM004T)
 
+## Общаемся с PZEM004T по UART
 
 Добавляем доступ на UART
 ```bash
@@ -38,6 +39,3 @@ echo -e "\xB3\x00\x00\x00\x00\x00\xB3" > /dev/ttyACM0
 Также посылать и получать данные в HEX формате можно программой CuteCom
 
 ![CuteCom](/kmaximv/Wi-Fi-Sensor/blob/master/screenshots/CuteCom.png)
-
-Библиотека для Arduino IDE [скачать](https://github.com/olehs/PZEM004T)
-
