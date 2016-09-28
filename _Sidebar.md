@@ -9,12 +9,12 @@
 - [Железо](Железо)
 - [DC-DC MP1584EN](DC-DC-MP1584EN)
 - [PIR HC-SR501](PIR-HC-SR501) 
+- [PZEM-004T](PZEM-004T-Energy-monitor) 
 - [Схема](Схема) 
 - [Печатная плата](Печатная-плата) 
 - [Web-интерфес](Web-интерфес) 
 - [OpenHab](OpenHab)
 - [Raspberry Pi 2](Raspberry-Pi-2)
 - [Orange Pi PC](Orange-Pi-PC)
-
 
 [FAQ](FAQ)
