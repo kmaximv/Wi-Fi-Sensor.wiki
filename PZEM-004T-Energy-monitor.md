@@ -1,3 +1,6 @@
+[espsoftwareserial](https://github.com/plerup/espsoftwareserial)
+
+
 Добавляем доступ на UART
 ```bash
 sudo chmod 666 /dev/ttyACM0
