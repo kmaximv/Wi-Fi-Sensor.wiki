@@ -1,4 +1,6 @@
-[espsoftwareserial](https://github.com/plerup/espsoftwareserial)
+### Arduino библиотеки
+    [EspSoftwareSerial](https://github.com/plerup/espsoftwareserial)
+    [PZEM004T](https://github.com/olehs/PZEM004T)
 
 
 Добавляем доступ на UART
