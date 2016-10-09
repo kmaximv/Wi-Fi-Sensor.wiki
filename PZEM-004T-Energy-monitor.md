@@ -2,6 +2,9 @@
 - [EspSoftwareSerial](https://github.com/plerup/espsoftwareserial)
 - [PZEM004T](https://github.com/olehs/PZEM004T)
 
+### Web-интерфейс
+[![Status](/kmaximv/Wi-Fi-Sensor/blob/master/screenshots/web/pzem_status.png)](/kmaximv/Wi-Fi-Sensor/blob/master/screenshots/web/pzem_status.png)
+
 ## Общаемся с PZEM004T по UART
 
 Добавляем доступ на UART
