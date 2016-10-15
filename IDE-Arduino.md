@@ -1,6 +1,6 @@
 ### Прошиваем с помощью IDE Arduino
-   - Устанавливаем IDE Arduino 1.6.5
-   - Устанавливаем Arduino core for ESP8266 Staging version  [Ссылка](https://github.com/esp8266/Arduino)
+   - Устанавливаем IDE Arduino 1.6.8 или 1.6.9
+   - Устанавливаем Arduino core for ESP8266 Stable version  [Ссылка](https://github.com/esp8266/Arduino#stable-version-)
    - Устанавливаем библиотеки Arduino, перечисленные [ниже] (https://github.com/kmaximv/Wi-Fi-Sensor/wiki/Библиотеки-arduino)
    - Скачиваем файлы по [ссылке](https://github.com/kmaximv/Wi-Fi-Sensor/tree/master/esp_sensor)
    - Открываем файл с расширением *.ino в программе IDE Arduino
