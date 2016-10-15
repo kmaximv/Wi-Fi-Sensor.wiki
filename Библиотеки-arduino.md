@@ -12,7 +12,6 @@
 - BME280        [Ссылка](https://github.com/sparkfun/SparkFun_BME280_Arduino_Library)
 - HTU21D        [Ссылка](https://github.com/enjoyneering/HTU21D)
 - NTPClient     [Ссылка](https://github.com/kmaximv/NTPClient/archive/master.zip)
-- EspSoftwareSerial [Ссылка](https://github.com/plerup/espsoftwareserial) (используется с PZEM004T)
 - PZEM004T          [Ссылка](https://github.com/olehs/PZEM004T)
 
 
