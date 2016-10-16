@@ -1,5 +1,19 @@
 ### Web-интерфейс
-[![Status](/kmaximv/Wi-Fi-Sensor/blob/master/screenshots/web/pzem_status.png)](/kmaximv/Wi-Fi-Sensor/blob/master/screenshots/web/pzem_status.png)
+![Status](/kmaximv/Wi-Fi-Sensor/blob/master/screenshots/PZEM/pzem_status.png)
+
+### OpenHab
+
+Файлы настроек [Ссылка](https://github.com/kmaximv/Wi-Fi-Sensor/tree/master/OpenHab/PZEM/configurations)
+
+Иконки [Ссылка](https://github.com/kmaximv/Wi-Fi-Sensor/tree/master/OpenHab/PZEM/icons)
+
+![Home](/kmaximv/Wi-Fi-Sensor/blob/master/screenshots/PZEM/OpenHab_home.png)
+![Energy](/kmaximv/Wi-Fi-Sensor/blob/master/screenshots/PZEM/OpenHab_energy.png)
+
+### Тестовый образец
+
+![EnergyMon](/kmaximv/Wi-Fi-Sensor/blob/master/screenshots/PZEM/test_sample.jpg)
+
 
 ## Общаемся с PZEM004T по UART
 
@@ -37,4 +51,4 @@ echo -e "\xB3\x00\x00\x00\x00\x00\xB3" > /dev/ttyACM0
 
 Также посылать и получать данные в HEX формате можно программой CuteCom
 
-![CuteCom](/kmaximv/Wi-Fi-Sensor/blob/master/screenshots/CuteCom.png)
+![CuteCom](/kmaximv/Wi-Fi-Sensor/blob/master/screenshots/PZEM/CuteCom.png)
