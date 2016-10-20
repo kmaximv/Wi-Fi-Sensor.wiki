@@ -12,7 +12,7 @@
 - BME280        [Ссылка](https://github.com/sparkfun/SparkFun_BME280_Arduino_Library)
 - HTU21D        [Ссылка](https://github.com/enjoyneering/HTU21D)
 - NTPClient     [Ссылка](https://github.com/kmaximv/NTPClient/archive/master.zip)
-- PZEM004T          [Ссылка](https://github.com/olehs/PZEM004T)
+- PZEM004T          [Ссылка](https://github.com/kmaximv/PZEM004T/archive/master.zip)
 
 
 Использование опциональных библиотек можно включать/выключать в файле **json_config.h**
