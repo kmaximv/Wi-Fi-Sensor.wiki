@@ -3,7 +3,7 @@
 #### Базовые библиотеки
 
 - ArduinoJson   [Ссылка](https://github.com/bblanchon/ArduinoJson)
-- Pubsubclient  [Ссылка](https://github.com/knolleary/pubsubclient)
+- Adafruit MQTT [Ссылка](https://github.com/adafruit/Adafruit_MQTT_Library)
 - SimpleTimer   [Ссылка](https://github.com/schinken/SimpleTimer)
 
 #### Опциональные библиотеки
