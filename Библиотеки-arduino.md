@@ -11,6 +11,7 @@
 - BH1750 (_forked_)    [Ссылка](https://github.com/kmaximv/BH1750/archive/master.zip)
 - BME280             [Ссылка](https://github.com/sparkfun/SparkFun_BME280_Arduino_Library)
 - HTU21D             [Ссылка](https://github.com/enjoyneering/HTU21D)
+- Arduino-DHT  [Ссылка](https://github.com/markruys/arduino-DHT)
 - NTPClient (_forked_) [Ссылка](https://github.com/kmaximv/NTPClient/archive/master.zip)
 - PZEM004T (_forked_)  [Ссылка](https://github.com/kmaximv/PZEM004T/archive/master.zip)
 
