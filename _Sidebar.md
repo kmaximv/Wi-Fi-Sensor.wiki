@@ -12,7 +12,7 @@
 - [PZEM-004T](PZEM-004T-Energy-monitor) 
 - [Схема](Схема) 
 - [Печатная плата](Печатная-плата) 
-- [Web-интерфес](Web-интерфес) 
+- [Web интерфес](Web-интерфейс) 
 - [OpenHab](OpenHab)
 - [Raspberry Pi 2](Raspberry-Pi-2)
 - [Orange Pi PC](Orange-Pi-PC)
