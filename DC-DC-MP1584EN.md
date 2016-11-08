@@ -10,4 +10,4 @@
 
 `(30k * 200k) / (30k + 200k) = 26,09 кОм`
 
-[![Schema_LED](/kmaximv/Wi-Fi-Sensor/blob/master/screenshots/Schema_LED.png)](/kmaximv/Wi-Fi-Sensor/blob/master/screenshots/Schema_LED.png)
+![MP1584EN](/kmaximv/Wi-Fi-Sensor/blob/master/screenshots/MP1584EN.jpg)
