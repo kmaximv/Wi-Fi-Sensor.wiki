@@ -16,5 +16,6 @@
 - [OpenHab](OpenHab)
 - [Raspberry Pi 2](Raspberry-Pi-2)
 - [Orange Pi PC](Orange-Pi-PC)
+- [Syslog](Syslog-Server)
 
 [FAQ](FAQ)
