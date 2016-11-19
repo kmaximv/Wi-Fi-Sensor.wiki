@@ -1,3 +1,7 @@
+### Переделка на 3.3V
+
+Чтобы модуль работал от 3.3V на PZEM 004T меняем резистор _R17_ **1 kOm** на **510 Om**
+
 ### Web-интерфейс
 ![Status](/kmaximv/Wi-Fi-Sensor/blob/master/screenshots/PZEM/pzem_status.png)
 
