@@ -17,7 +17,7 @@
 - PZEM004T (_forked_)  [Ссылка](https://github.com/kmaximv/PZEM004T/archive/master.zip)
 
 
-Использование опциональных библиотек можно включать/выключать в файле **json_config.h**
+Использование опциональных библиотек можно включать/выключать в файле **user_config.h**
 
 ```
 // --------------- Supported Sensors (Uncomment for Enable) -------------------
