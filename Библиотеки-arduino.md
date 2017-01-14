@@ -1,5 +1,9 @@
 ### Библиотеки Arduino:
 
+С версии выше 1.12 все используемые библиотеки будут включены в состав проекта. 
+
+Находятся они в папке esp_sensor/libraries
+
 #### Базовые библиотеки
 
 - ArduinoJson   [Ссылка](https://github.com/bblanchon/ArduinoJson)
